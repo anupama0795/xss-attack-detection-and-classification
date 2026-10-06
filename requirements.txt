@@ -1,6 +1,11 @@
-flask
 numpy
 pandas
+scipy
 scikit-learn
 xgboost
 joblib
+flask
+streamlit
+matplotlib
+requests
+fastmcp
